@@ -1,0 +1,9 @@
+# 01 · Computing foundations
+
+Slides: [01-computing-foundations.pdf](../../slides/01-computing-foundations.pdf)
+
+The question behind the session: when a machine produces something impressive, which parts did we specify, which came from examples, and which came from running it? The talk moves from Rule 30 (a one-line rule that draws a complex pattern) through NAND gates, Turing machines and universality, to the halting problem, what a passing test actually proves, and how search cost grows. The hands-on half builds a word-pair (bigram) text generator in Python. It counts which words follow "the", treats repeated pairs as evidence, then changes the data, context and sampling one at a time.
+
+## Files
+- `01-Computing_Foundations_Presenter_Notes.pdf`: presenter guide for the deck, including two optional slides (halting proof, greedy vs sampling)
+- `01-Tuesday_Computing_Narrative_Brief.pdf`: section-by-section narrative with hooks and timings
