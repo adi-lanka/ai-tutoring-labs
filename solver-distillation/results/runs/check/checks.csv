@@ -1,0 +1,8 @@
+n,check,how,result,verdict
+1,Hidden copies of val boards in training,Every val board compared with every training board under all 24 suit relabellings,0 of 20 val boards have a twin in training; all 300 boards are distinct shapes,pass
+2,Reproduces from scratch,Retrained the 3-seed ensemble with the same flags,"Val KL 0.1240 again, member KLs identical",pass
+3,KL computed correctly,"Recomputed from the raw saved predictions, outside train.py",0.1240; model gives probability only to legal actions and every row sums to 1,pass
+4,Lucky val boards?,"Three other sets of 20 val boards, test boards unchanged","0.1215, 0.1291 and 0.1373; the usual set sits mid-range",pass
+5,Spread over boards,Bootstrap over the 20 val boards,"95% interval 0.117 to 0.132; best board 0.103, worst 0.176",note
+6,Same board as the floor,Held out J♥9♥4♣ (a training board until now) and scored it against the overnight solve,"Model 0.127 vs solver-vs-tighter-solve 0.119 on the same 10,000 decisions",note
+7,Is it really at the floor?,Split KL into pure decisions (one action at least 90%) and mixed ones,"No. 69% of val KL is on pure decisions, where the model scores 0.11 against solver noise of 0.04. The totals match only because the model beats the solver's noise on mixed decisions",warn

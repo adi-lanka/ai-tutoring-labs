@@ -1,0 +1,58 @@
+time,holdout,features,size,epochs,params,train_rows,test_rows,model,test_kl,test_top1,test_pure,val_kl
+2026-10-28 09:35,boards:30 [300 boards],all,small,6,22663,900007,99993,node_avg,0.5443,0.624,0.259,
+2026-10-28 09:35,boards:30 [300 boards],all,small,6,22663,900007,99993,hand_bucket_avg,0.5443,0.624,0.259,
+2026-10-28 09:35,boards:30 [300 boards],all,small,6,22663,900007,99993,mlp_small_all,0.2561,0.832,0.608,
+2026-10-28 13:58,within:2,all,small,6,13831,345287,87771,node_avg,0.5570,0.616,0.263,
+2026-10-28 13:58,within:2,all,small,6,13831,345287,87771,hand_bucket_avg,0.4027,0.825,0.674,
+2026-10-28 13:58,within:2,all,small,6,13831,345287,87771,mlp_small_all,0.1937,0.868,0.666,
+2026-10-28 17:43,boards:30 [300 boards],all,small,6,22663,832995,99993,node_avg,0.5443,0.624,0.259,0.5486
+2026-10-28 17:43,boards:30 [300 boards],all,small,6,22663,832995,99993,hand_bucket_avg,0.5443,0.624,0.259,0.5486
+2026-10-28 17:43,boards:30 [300 boards],all,small,6,22663,832995,99993,mlp_small_all,0.2605,0.829,0.603,0.2547
+2026-10-28 17:51,boards:30 [300 boards],all,medium,6,111111,832995,99993,node_avg,0.5443,0.624,0.259,0.5486
+2026-10-28 17:51,boards:30 [300 boards],all,medium,6,111111,832995,99993,hand_bucket_avg,0.5443,0.624,0.259,0.5486
+2026-10-28 17:51,boards:30 [300 boards],all,medium,6,111111,832995,99993,mlp_medium_all,0.2318,0.845,0.658,0.2205
+2026-10-28 17:59,within:2,all,small,6,13831,345287,87771,node_avg,0.5570,0.616,0.263,
+2026-10-28 17:59,within:2,all,small,6,13831,345287,87771,hand_bucket_avg,0.4027,0.825,0.674,
+2026-10-28 17:59,within:2,all,small,6,13831,345287,87771,mlp_small_all,0.1937,0.868,0.666,
+2026-10-28 18:15,boards:30 [300 boards] canon,all,medium,6,111111,832995,99993,node_avg,0.5443,0.624,0.259,0.5486
+2026-10-28 18:15,boards:30 [300 boards] canon,all,medium,6,111111,832995,99993,hand_bucket_avg,0.5443,0.624,0.259,0.5486
+2026-10-28 18:15,boards:30 [300 boards] canon,all,medium,6,111111,832995,99993,mlp_medium_all,0.2139,0.856,0.674,0.2037
+2026-10-28 18:17,boards:30 [300 boards] canon,all,large,6,615943,832995,99993,node_avg,0.5443,0.624,0.259,0.5486
+2026-10-28 18:17,boards:30 [300 boards] canon,all,large,6,615943,832995,99993,hand_bucket_avg,0.5443,0.624,0.259,0.5486
+2026-10-28 18:17,boards:30 [300 boards] canon,all,large,6,615943,832995,99993,mlp_large_all,0.2027,0.863,0.712,0.1949
+2026-10-28 18:28,boards:30 [300 boards] canon:full,all,large,6,615943,832995,99993,node_avg,0.5443,0.624,0.259,0.5486
+2026-10-28 18:28,boards:30 [300 boards] canon:full,all,large,6,615943,832995,99993,hand_bucket_avg,0.5443,0.624,0.259,0.5486
+2026-10-28 18:28,boards:30 [300 boards] canon:full,all,large,6,615943,832995,99993,mlp_large_all,0.2006,0.864,0.711,0.1951
+2026-10-28 18:30,boards:30 [300 boards] canon iso_targets,all,large,6,615943,832995,99993,node_avg,0.5443,0.624,0.259,0.5486
+2026-10-28 18:30,boards:30 [300 boards] canon iso_targets,all,large,6,615943,832995,99993,hand_bucket_avg,0.5443,0.624,0.259,0.5486
+2026-10-28 18:30,boards:30 [300 boards] canon iso_targets,all,large,6,615943,832995,99993,mlp_large_all,0.2014,0.864,0.710,0.1946
+2026-10-28 18:35,boards:30 [300 boards] canon,rel,large,6,632839,832995,99993,node_avg,0.5443,0.624,0.259,0.5486
+2026-10-28 18:35,boards:30 [300 boards] canon,rel,large,6,632839,832995,99993,hand_bucket_avg,0.5443,0.624,0.259,0.5486
+2026-10-28 18:35,boards:30 [300 boards] canon,rel,large,6,632839,832995,99993,mlp_large_rel,0.1830,0.874,0.730,0.1739
+2026-10-28 18:36,boards:30 [300 boards] canon board_tex,all,large,6,625671,832995,99993,node_avg,0.5443,0.624,0.259,0.5486
+2026-10-28 18:36,boards:30 [300 boards] canon board_tex,all,large,6,625671,832995,99993,hand_bucket_avg,0.5443,0.624,0.259,0.5486
+2026-10-28 18:36,boards:30 [300 boards] canon board_tex,all,large,6,625671,832995,99993,mlp_large_all,0.1942,0.867,0.713,0.1893
+2026-10-28 18:37,boards:30 [300 boards] canon line_feats,all,large,6,621575,832995,99993,node_avg,0.5443,0.624,0.259,0.5486
+2026-10-28 18:37,boards:30 [300 boards] canon line_feats,all,large,6,621575,832995,99993,hand_bucket_avg,0.5443,0.624,0.259,0.5486
+2026-10-28 18:37,boards:30 [300 boards] canon line_feats,all,large,6,621575,832995,99993,mlp_large_all,0.1988,0.865,0.711,0.1906
+2026-10-28 18:41,boards:30 [300 boards] augment:1,all,medium,6,111111,1665990,99993,node_avg,0.5443,0.624,0.259,0.5486
+2026-10-28 18:41,boards:30 [300 boards] augment:1,all,medium,6,111111,1665990,99993,hand_bucket_avg,0.5443,0.624,0.259,0.5486
+2026-10-28 18:41,boards:30 [300 boards] augment:1,all,medium,6,111111,1665990,99993,mlp_medium_all,0.1973,0.864,0.698,0.1876
+2026-10-28 18:42,boards:30 [300 boards] canon board_tex line_feats,rel,large,6,648199,832995,99993,node_avg,0.5443,0.624,0.259,0.5486
+2026-10-28 18:42,boards:30 [300 boards] canon board_tex line_feats,rel,large,6,648199,832995,99993,hand_bucket_avg,0.5443,0.624,0.259,0.5486
+2026-10-28 18:42,boards:30 [300 boards] canon board_tex line_feats,rel,large,6,648199,832995,99993,mlp_large_rel,0.1730,0.879,0.738,0.1668
+2026-10-28 19:10,boards:30 [300 boards] canon board_tex line_feats,rel,large,6,1944597,832995,99993,node_avg,0.5443,0.624,0.259,0.5486
+2026-10-28 19:10,boards:30 [300 boards] canon board_tex line_feats,rel,large,6,1944597,832995,99993,hand_bucket_avg,0.5443,0.624,0.259,0.5486
+2026-10-28 19:10,boards:30 [300 boards] canon board_tex line_feats,rel,large,6,1944597,832995,99993,mlp_large_rel_ens3,0.1580,0.886,0.738,0.1516
+2026-10-28 19:14,boards:30 [300 boards] canon board_tex line_feats,rel,large,6,648199,2500000,300000,node_avg,0.5452,0.625,0.259,0.5488
+2026-10-28 19:14,boards:30 [300 boards] canon board_tex line_feats,rel,large,6,648199,2500000,300000,hand_bucket_avg,0.5452,0.625,0.259,0.5488
+2026-10-28 19:14,boards:30 [300 boards] canon board_tex line_feats,rel,large,6,648199,2500000,300000,mlp_large_rel,0.1496,0.892,0.773,0.1410
+2026-10-28 19:18,boards:30 [300 boards] canon board_tex line_feats,rel,large,12,648199,2500000,300000,node_avg,0.5452,0.625,0.259,0.5488
+2026-10-28 19:18,boards:30 [300 boards] canon board_tex line_feats,rel,large,12,648199,2500000,300000,hand_bucket_avg,0.5452,0.625,0.259,0.5488
+2026-10-28 19:18,boards:30 [300 boards] canon board_tex line_feats,rel,large,12,648199,2500000,300000,mlp_large_rel,0.1550,0.894,0.794,0.1481
+2026-10-28 19:24,boards:30 [300 boards] canon board_tex line_feats,rel,large,6,1944597,2500000,300000,node_avg,0.5452,0.625,0.259,0.5488
+2026-10-28 19:24,boards:30 [300 boards] canon board_tex line_feats,rel,large,6,1944597,2500000,300000,hand_bucket_avg,0.5452,0.625,0.259,0.5488
+2026-10-28 19:24,boards:30 [300 boards] canon board_tex line_feats,rel,large,6,1944597,2500000,300000,mlp_large_rel_ens3,0.1319,0.902,0.771,0.1240
+2026-10-29 13:18,boards:30 [300 boards] canon board_tex line_feats,rel,large,6,1944597,2500000,300000,node_avg,0.5452,0.625,0.259,0.5488
+2026-10-29 13:18,boards:30 [300 boards] canon board_tex line_feats,rel,large,6,1944597,2500000,300000,hand_bucket_avg,0.5452,0.625,0.259,0.5488
+2026-10-29 13:18,boards:30 [300 boards] canon board_tex line_feats,rel,large,6,1944597,2500000,300000,mlp_large_rel_ens3,0.1319,0.902,0.771,0.1240

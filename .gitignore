@@ -1,0 +1,25 @@
+# Solver data and large artifacts (kept local, not published)
+**/rows/
+**/rows_tight/
+**/runs/*
+!**/runs/check/
+**/runs/check/*
+!**/runs/check/checks.csv
+*.csv.gz
+*.json
+*.npz
+grid.html
+*.log
+
+# Python / tooling
+__pycache__/
+*.pyc
+.claude/
+.DS_Store
+
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+*secret*

@@ -1,0 +1,16 @@
+id,time,experiment,flags,predicted_val_kl,model,params,train_rows,node_val_kl,bucket_val_kl,model_val_kl,model_val_top1,model_train_kl
+20261028-174613,2026-10-28 17:47,"baseline: small model, all features",(baseline),,mlp_small_all,22663,832995,0.5486,0.5486,0.2547,0.833,0.2428
+20261028-175028,2026-10-28 17:51,bigger model (medium),--size medium,,mlp_medium_all,111111,832995,0.5486,0.5486,0.2205,0.851,0.1896
+20261028-181520,2026-10-28 18:16,"suits don't matter (--canon), medium",--size medium --canon,,mlp_medium_all,111111,832995,0.5486,0.5486,0.2037,0.861,0.1812
+20261028-181617,2026-10-28 18:17,"large model, --canon",--size large --canon,,mlp_large_all,615943,832995,0.5486,0.5486,0.1949,0.868,0.1475
+20261028-182719,2026-10-28 18:28,"full suit canon, large",--size large --canon full,,mlp_large_all,615943,832995,0.5486,0.5486,0.1951,0.867,0.1459
+20261028-182913,2026-10-28 18:30,"twin-averaged targets, large, --canon",--size large --canon --iso_targets [sample_10k_iso.csv.gz],,mlp_large_all,615943,832995,0.5486,0.5486,0.1946,0.867,0.1469
+20261028-183433,2026-10-28 18:35,relative ranks (--features rel),--size large --canon --features rel,,mlp_large_rel,632839,832995,0.5486,0.5486,0.1739,0.879,0.129
+20261028-183545,2026-10-28 18:36,board texture (--board_tex),--size large --canon --board_tex,,mlp_large_all,625671,832995,0.5486,0.5486,0.1893,0.87,0.1437
+20261028-183652,2026-10-28 18:37,line as numbers (--line_feats),--size large --canon --line_feats,,mlp_large_all,621575,832995,0.5486,0.5486,0.1906,0.869,0.1457
+20261028-183805,2026-10-28 18:41,"suit augmentation x1, medium, no canon",--size medium --augment 1,,mlp_medium_all,111111,1665990,0.5486,0.5486,0.1876,0.87,0.1637
+20261028-184152,2026-10-28 18:43,combined: rel + board_tex + line_feats,--size large --canon --features rel --board_tex --line_feats,,mlp_large_rel,648199,832995,0.5486,0.5486,0.1668,0.881,0.1232
+20261028-190920,2026-10-28 19:11,ensemble of 3 seeds: combined (rel + board_tex + line_feats),--size large --canon --features rel --board_tex --line_feats --ensemble 3,,mlp_large_rel_ens3,1944597,832995,0.5486,0.5486,0.1516,0.891,0.1127
+20261028-191146,2026-10-28 19:14,"combined, all 3M rows (no limit)",--size large --canon --features rel --board_tex --line_feats --limit 0,,mlp_large_rel,648199,2500000,0.5488,0.5488,0.141,0.898,0.0989
+20261028-191507,2026-10-28 19:19,"combined, all 3M rows, 12 epochs",--size large --canon --features rel --board_tex --line_feats --limit 0 --epochs 12,,mlp_large_rel,648199,2500000,0.5488,0.5488,0.1481,0.899,0.0708
+20261028-191929,2026-10-28 19:24,"ensemble of 3 seeds: combined, all 3M rows, 6 epochs",--size large --canon --features rel --board_tex --line_feats --limit 0 --ensemble 3,,mlp_large_rel_ens3,1944597,2500000,0.5488,0.5488,0.124,0.906,0.0874
