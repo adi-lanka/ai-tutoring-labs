@@ -16,3 +16,4 @@ In my run:
 - `03-othello-cue-sheet.pdf`: timed cue sheet
 - `03-othello-notebook-cues.pdf`: cell-by-cell notebook cues
 - `03-othello-gpt-notebook-guide.pdf`: what each part of the notebook does, with questions and answers
+- `othello_gpt.ipynb`: loads Othello-GPT, probes it for the board, and flips squares inside the model to see if its moves change · [Open in Colab](https://colab.research.google.com/github/adi-lanka/ai-tutoring-labs/blob/main/notes/03-othello-gpt/othello_gpt.ipynb)

@@ -16,3 +16,5 @@ The session closes by comparing the two failure modes, overfitting and reward ha
 - `02-makemore-vs-gridworld-table.pdf`: one-page comparison (learning signal, data, update, failure mode, scale)
 - `02-makemore-vs-gridworld-notes.pdf`: discussion notes for the comparison
 - `02-session1-recap.pdf`: recap of lesson 01 with a self-test
+- `Makemore_Annotated.ipynb`: builds the bigram name generator by counting, scores it, then learns the same table with gradient descent in PyTorch · [Open in Colab](https://colab.research.google.com/github/adi-lanka/ai-tutoring-labs/blob/main/notes/02-examples-vs-rewards/Makemore_Annotated.ipynb)
+- `Gridworld_TD_Annotated.ipynb`: TD learning and Q-learning on the 3×4 grid, ending with the pit that pays +3 · [Open in Colab](https://colab.research.google.com/github/adi-lanka/ai-tutoring-labs/blob/main/notes/02-examples-vs-rewards/Gridworld_TD_Annotated.ipynb)

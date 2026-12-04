@@ -13,3 +13,4 @@ A brute-force best response shows the trade-off. The equilibrium can't be beaten
 - `Kuhn_CFR_Discussion_Presenter_Notes.pdf`: discussion notes (advantage and GRPO, multiple equilibria, interventions)
 - `AKQ_Game_Basics_and_Sharp_Discussion.pdf`: handout on the AKQ toy game, the step before Kuhn
 - `Phil_AI_Discussion_Questions.pdf`: ten big-picture AI questions for discussion
+- `kuhn_poker_solver.ipynb`: regret matching on rock-paper-scissors, a CFR solver for Kuhn poker, and a perfect exploiter played against strategies set with sliders · [Open in Colab](https://colab.research.google.com/github/adi-lanka/ai-tutoring-labs/blob/main/notes/04-kuhn-poker/kuhn_poker_solver.ipynb)

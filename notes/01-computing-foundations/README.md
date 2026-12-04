@@ -7,3 +7,4 @@ The question behind the session: when a machine produces something impressive, w
 ## Files
 - `01-Computing_Foundations_Presenter_Notes.pdf`: presenter guide for the deck, including two optional slides (halting proof, greedy vs sampling)
 - `01-Tuesday_Computing_Narrative_Brief.pdf`: section-by-section narrative with hooks and timings
+- `python_fundamentals.ipynb`: Python basics through poker examples: values, decisions, text and lists, loops, functions and dictionaries, ending on the way to the bigram model · [Open in Colab](https://colab.research.google.com/github/adi-lanka/ai-tutoring-labs/blob/main/notes/01-computing-foundations/python_fundamentals.ipynb)

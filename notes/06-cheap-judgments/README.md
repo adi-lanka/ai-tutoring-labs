@@ -17,3 +17,5 @@ Speed, cost and benchmark figures in the intro are the vendor's or third parties
 - `cheap-judgments-one-pager.pdf`: what the student does and should see at each point
 - `cheap-judgments-cue-sheet.pdf`: timed cue sheet with setup checklist
 - `cheap-judgments-presenter-notes.pdf`: the story, the ideas to leave with, and likely questions
+- `cheap_judgments.ipynb`: evaluates the Jev decision model on 60 support tickets: accuracy, calibration, a cost-based threshold, and a final look at the 20 held-out tickets; needs an OpenRouter key · [Open in Colab](https://colab.research.google.com/github/adi-lanka/ai-tutoring-labs/blob/main/notes/06-cheap-judgments/cheap_judgments.ipynb)
+- `jev_smoke_test.ipynb`: one request to check that an OpenRouter key and the Jev endpoint work · [Open in Colab](https://colab.research.google.com/github/adi-lanka/ai-tutoring-labs/blob/main/notes/06-cheap-judgments/jev_smoke_test.ipynb)

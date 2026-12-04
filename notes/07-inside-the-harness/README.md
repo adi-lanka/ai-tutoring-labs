@@ -27,3 +27,4 @@ Comparison figures quoted in the part pages come from the outside talk the noteb
 - `part8-contest.pdf`: the prompt contest
 - `arize-moments.pdf`: which Arize views are worth opening
 - `harness-4-8.pdf`: one-pager for parts 4–8
+- `inside_the_harness.ipynb`: the session notebook: a Claude Agent SDK stock-report agent traced in Arize AX, then human labels, a code eval, LLM judges and the prompt contest; needs Anthropic and Arize keys · [Open in Colab](https://colab.research.google.com/github/adi-lanka/ai-tutoring-labs/blob/main/notes/07-inside-the-harness/inside_the_harness.ipynb)

@@ -16,3 +16,4 @@ The second half maps this onto distilling a poker solver. The search is the teac
 - `show-your-work-presenter-notes.pdf`: one-page run sheet
 - `show-your-work-student-steps.pdf`: what the student runs in each part, with the predictions to make first
 - `show-your-work-talk-sheet.pdf`: talk sheet for the distillation discussion
+- `show_your_work.ipynb`: trains two small transformers on multiplication, answers only vs worked steps, and tests whether the model uses its working; pre-trained weights included for CPU runs · [Open in Colab](https://colab.research.google.com/github/adi-lanka/ai-tutoring-labs/blob/main/notes/05-show-your-work/show_your_work.ipynb)
