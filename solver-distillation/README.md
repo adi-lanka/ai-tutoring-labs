@@ -63,5 +63,5 @@ Options: `canon` relabels suits so suit-swapped boards look identical, `board_te
 
 ## My role
 
-I designed the distillation pipeline, ran the experiments, and taught it hands-on.
+I built the distillation pipeline and ran the experiments: model sizes, features, suit canonicalization, and the leakage checks. I scored the final ensemble once on a sealed test, and measured the solver's own noise floor to see how close the model could get. I also taught the work hands-on as a series of one-on-one labs.
 
